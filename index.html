@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>.piskel to PNG Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>.piskel to PNG Converter</h1>
+
+    <div class="controls">
+      <input type="file" id="fileInput" accept=".piskel,.json" />
+      <label>
+        Scale:
+        <select id="scaleSelect">
+          <option value="1" selected>1x (Original)</option>
+          <option value="2">2x</option>
+          <option value="4">4x</option>
+          <option value="8">8x</option>
+        </select>
+      </label>
+      <button id="downloadBtn" disabled>Download PNG</button>
+    </div>
+
+    <p id="status">Select a .piskel file to generate a sprite sheet PNG.</p>
+    <div class="preview-box">
+      <canvas id="canvas"></canvas>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
