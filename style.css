@@ -1,0 +1,53 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #1e1e24;
+  color: #f4f4f6;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.container {
+  max-width: 720px;
+  width: 100%;
+  background: #2b2b36;
+  padding: 1.5rem;
+  border-radius: 10px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+button, select, input[type="file"] {
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #444455;
+  background: #1e1e24;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.preview-box {
+  overflow-x: auto;
+  padding: 1rem;
+  background: repeating-conic-gradient(#383846 0% 25%, #2f2f3b 0% 50%) 50% / 16px 16px;
+  border-radius: 6px;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+canvas {
+  image-rendering: pixelated;
+}
